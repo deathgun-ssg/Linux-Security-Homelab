@@ -201,7 +201,7 @@ This lab exists to practice things that don't show up in tutorials:
 
 ---
 
-*Part of my broader cybersecurity portfolio — see [profile README](https://github.com/SSG-143) for other projects.*
+*Part of my broader cybersecurity portfolio — see [profile README](https://github.com/deathgun-ssg) for other projects.*
 
 [![Athena OS](https://img.shields.io/badge/Built%20on-Athena%20OS-1793d1?style=flat-square&logo=archlinux&logoColor=white)](https://athenaos.org)
 [![Blue Team](https://img.shields.io/badge/Focus-Blue%20Team%20%7C%20Hardening-blue?style=flat-square)]()
